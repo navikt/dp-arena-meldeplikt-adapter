@@ -4,7 +4,7 @@ val kotlinLoggingVersion = "3.0.5"
 val logbackVersion = "1.6.8"
 val logstashEncoderVersion = "9.0"
 val mockOauthVersion = "7.0.2"
-val mockkVersion = "1.14.12"
+val mockkVersion = "1.14.13"
 
 sourceSets {
     this.getByName("main") {
