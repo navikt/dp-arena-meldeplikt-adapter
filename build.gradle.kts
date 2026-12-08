@@ -3,7 +3,7 @@ val jacksonVersion = "2.23.0"
 val kotlinLoggingVersion = "3.0.5"
 val logbackVersion = "1.6.8"
 val logstashEncoderVersion = "9.0"
-val mockOauthVersion = "8.0.0"
+val mockOauthVersion = "8.0.1"
 val mockkVersion = "1.14.12"
 
 sourceSets {
