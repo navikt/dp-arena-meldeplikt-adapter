@@ -1,4 +1,4 @@
-val ktorVersion = "3.6.2"
+val ktorVersion = "3.6.3"
 val jacksonVersion = "2.23.1"
 val kotlinLoggingVersion = "3.0.5"
 val logbackVersion = "1.6.8"
