@@ -1,7 +1,7 @@
-val ktorVersion = "3.6.2"
+val ktorVersion = "3.6.3"
 val jacksonVersion = "2.23.1"
 val kotlinLoggingVersion = "3.0.5"
-val logbackVersion = "1.6.8"
+val logbackVersion = "1.6.10"
 val logstashEncoderVersion = "9.0"
 val mockOauthVersion = "8.1.0"
 val mockkVersion = "1.14.12"
@@ -25,7 +25,7 @@ plugins {
     application
 
     // Apply the Ktor plugin to create the application distribution
-    id("io.ktor.plugin") version "3.6.2"
+    id("io.ktor.plugin") version "3.6.3"
 }
 
 application {
@@ -44,7 +44,7 @@ dependencies {
     implementation("io.ktor:ktor-server-auth:$ktorVersion")
     implementation("io.ktor:ktor-server-status-pages:$ktorVersion")
     implementation("io.ktor:ktor-server-metrics-micrometer:$ktorVersion")
-    implementation("io.micrometer:micrometer-registry-prometheus:1.18.0")
+    implementation("io.micrometer:micrometer-registry-prometheus:1.18.1")
 
     implementation("io.ktor:ktor-client-core:$ktorVersion")
     implementation("io.ktor:ktor-client-cio:$ktorVersion")
